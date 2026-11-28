@@ -2,183 +2,176 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Home - Ben Jankowski</title>
 
-        <link rel="stylesheet" href="/assets/styles/root.css">
-        <link rel="stylesheet" href="/assets/styles/index.css">
+        <link rel="stylesheet" href="/styles/root.css">
+        <link rel="stylesheet" href="/styles/main.css">
+        <link rel="stylesheet" href="/styles/components.css">
     </head>
 
     <body>
-
-        <header>
-            <img src="/assets/images/self_photo.webp" alt="self photo">
+        <div id="header" class="title-grid">
+            <img class="self-image" src="/images/self_photo.webp" alt="Ben Jankowski">
 
             <div class="info-text">
-                <h1>Benjamin Jankowski</h1>
-                <p>he/him - Developer • Student • Enthusiast</p>
+                <h1>Ben Jankowski</h1>
+                <p class="sub-text">He / Him - Developer • Student • Enthusiast</p>
 
                 <br>
 
-                <p>
-                    <img class="icon" src="/assets/images/location-pin.svg" alt="location">
-                    Milwaukee, WI
-                </p>
+                <div class="img-link">
+                    <img src="/icons/location-pin.svg" alt="location">
+                    <p>Milwaukee, WI</p>
+                </div>
 
-                <p>
-                    <img class="icon" src="/assets/images/email.svg" alt="email">
+                <h3 class="section-title">Contact</h3>
+
+                <div class="img-link">
+                    <img src="/icons/email.svg" alt="email">
                     <a href="mailto:ben@jkowski.com">ben@jkowski.com</a>
-                </p>
+                </div>
 
-                <p>
-                    <img class="icon" src="/assets/images/phone.svg" alt="phone">
+                <div class="img-link">
+                    <img src="/icons/phone.svg" alt="phone">
                     <a href="tel:414-331-6982">+1-(414)-331-6982</a>
-                </p>
+                </div>
             </div>
 
-        </header>
+            <div class="links-page">
+                <h3>Quick Links</h3>
 
-        <div class="service-links">
-            <hr>
+                <div class="img-link">
+                    <img src="/icons/services/github.svg" alt="github">
+                    <a href="https://github.com/jkowskib">GitHub</a>
+                </div>
 
-            <p>
-                <img class="icon" src="/assets/images/signal.svg" alt="signal logo">
-                <a href="https://signal.org/download/" target="_blank">jkowskib.01</a>
-            </p>
-
-            <p>
-                <img class="icon" src="/assets/images/github.svg" alt="github logo">
-                <a href="https://github.com/jkowskib" target="_blank">GitHub</a>
-            </p>
-
-            <p>
-                <img class="icon" src="/assets/images/paypal.svg" alt="paypal logo">
-                <a href="https://paypal.com/" target="_blank">@benjankow</a>
-            </p>
-
-            <p>
-                <img class="icon" src="/assets/images/discord.svg" alt="discord logo">
-                <a href="https://discord.com/users/1289352254507192340" target="_blank">Discord</a>
-            </p>
-
-            <hr>
+                <div class="img-link">
+                    <img src="/icons/services/linkedin.svg" alt="linkedin">
+                    <a href="https://www.linkedin.com/in/benjamin-jankowski-177653391/">LinkedIn</a>
+                </div>
+            </div>
         </div>
 
-        <div class="about-me">
-
+        <div id="about-me">
             <h1>About Me</h1>
-
             <p>
-                Ever since I first got into coding, it’s been more than just a hobby — it’s what inspired me to pursue a degree in Computer Engineering. 
-                I’m currently a student with a growing background in software development and a strong interest in both programming and hardware.
-                <br><br>
-                I’ve worked with a variety of programming languages like Python, Go, Java, and C#, and 
-                I’ve been exploring the world of web development through HTML, CSS, and JavaScript. 
-                My interest in hands-on tech also led me to robotics — I was the programming lead on my FIRST Robotics team, where I collaborated closely 
-                with others on both the design and mechanical sides of the project.
-                <br><br>
-                In high school, I took AP computer science classes and picked up Microsoft Office certifications for Word and Excel. 
-                Later on, I earned a computer networking certification in college to broaden my understanding of how systems connect and communicate.
-                <br><br>
-                I enjoy helping others when I can, whether it’s through answering questions or sharing resources I’ve found helpful. 
-                If you ever want to reach out, feel free to email me. If you'd like to chat by phone, just include your number and a quick intro in your message — 
-                that way I can get back to you when the timing’s right. Looking forward to connecting!
+                Ever since I got into computers, I have always found an interest in
+                how they function. Through programming, I was able to make software
+                that allowed me to experiment, build, and automate things.
             </p>
 
+            <p>
+                Over that time I tried many programming languages, library, tools,
+                and even hardware. I discovered Arduino and embedded systems,
+                including Raspberry PI. I used languages such as C, Python, Go,
+                C# and plenty more. I have also moved into HTML, CSS, JavaScript for
+                web development to make interfaces and also this website!
+            </p>
+
+            <p>
+                My interest also brought me into a FIRST robotics team at my high-school
+                where I eventually became the programming lead for the team. Also in
+                high-school I took AP classes where I took a computer science course
+                (which at this point I was way over-prepared for!) and also got some
+                Microsoft Office certifications.
+            </p>
+
+            <p>
+                Through time and experience I eventually found myself graduating
+                high-school and having to decide what I wanted to do. Through careful
+                thought, I eventually decided on taking a Computer Engineering degree.
+                During time at college I also got a computer networking certification.
+            </p>
+
+            <p>
+                I have always enjoyed helping others where I can and using my knowledge
+                and experience to help in guiding others. Looking forward to connecting!
+            </p>
         </div>
 
-        <div class="grid-box">
+        <div id="education" class="card-grid">
+            <h1>Education</h1>
 
-            <div class="education">
+            <hr>
 
-                <h1>Education</h1>
-
-                <div class="edu-spot">
-                    <h2>South Milwaukee High School</h2>
-                    <h3>2018 - 2022 | 4 years</h3>
+            <div class="card-container">
+                <div class="card-item">
+                    <h1>South Milwaukee High School</h1>
+                    <h2 class="sub-text">2018 - 2022</h2>
                     <p>General Education</p>
                 </div>
 
-                <div class="edu-spot">
-                    <h2>Milwaukee Area Technical College</h2>
-                    <h3>2022-2024 | 2 years</h3>
-                    <p>Got my network certification and took some review and required classes</p>
+                <div class="card-item">
+                    <h1>Milwaukee Area Technical College</h1>
+                    <h2 class="sub-text">2022 - 2024</h2>
+                    <p>Took review classes and transfer credits</p>
                 </div>
 
-                <div class="edu-spot">
-                    <h2>Milwaukee School of Engineering</h2>
-                    <h3>2024-2028 | 4 years</h3>
-                    <p>Enrolled for a Computer Engineering degree expected for 2028</p>
-                </div>
-
-                <hr>
-
-                <h1>Certifications</h1>
-
-                <div class="edu-spot">
-                    <h2>Microsoft Certification</h2>
-                    <h3>Certiport • 2019</h3>
-                    <p>
-                        Archived a passing score on both the Microsoft Word and Excel certifications
-
-                        <br><br>
-
-                        Microsoft Word [dCP5-XVHT] • Microsoft Excel [wAmJ2-22X8]
-                        <br>
-                        Student ID: Benjamin Jankowski
-                        <br><br>
-
-                        <a href="https://verify.certiport.com" target="_blank">Verification</a>
-                    </p>
-                </div>
-
-                <div class="edu-spot">
-                    <h2>Network Pro Certification</h2>
-                    <h3>CompTIA • 2023</h3>
-                    <p>
-                        Achieved a network pro certification for networking including;
-                        planning, installation, configuration, security, and troubleshooting network issues
-
-                        <br><br>
-
-                        <a href="https://verification.testout.com/verifycert/6-1C6-V5LTH3" target="_blank">Verification</a>
-                    </p>
-                </div>
-
-            </div>
-
-            <div class="experience">
-                <h1>Experience</h1>
-
-                <div class="exp-spot">
-                    <h2>FIRST Robotics</h2>
-                    <h3>Team Captain • 2019-2022</h3>
-                    <p>
-                        Participated as a team captain in
-                        <a href="https://www.rocketrobotics.org" target="_blank">Rocket Robotics</a>
-                        for programming in the Java programming language. I also worked with the other internal teams
-                        to coordinate and program including helping with building robots.
-                    </p>
-                </div>
-
-                <div class="exp-spot">
-                    <h2>Programming</h2>
-                    <h3>Backend/Frontend • 2015-Present</h3>
-                    <p>
-                        Experience in Python, GoLang, C#, Java, C, C++, Rust, HTML, CSS, and JS with the most experience
-                        in Python. Currently, I am working more with HTML and CSS mixed with some JS to make web front ends
-                        for some of my programs. My purpose for trying so many languages is to allow me to find the languages
-                        I am most productive in and also to use the most effective tool for the project I wish to develop.
-                    </p>
+                <div class="card-item">
+                    <h1>Milwaukee School of Engineering</h1>
+                    <h2 class="sub-text">2024 - 2028</h2>
+                    <p>Enrolled for a Computer Engineering degree</p>
                 </div>
             </div>
-
         </div>
 
+        <div id="certifications" class="card-grid">
+            <h1>Certifications</h1>
+
+            <hr>
+
+            <div class="card-container">
+                <div class="card-item">
+                    <h1>Microsoft Certification</h1>
+                    <h2 class="sub-text">Certiport - 2019</h2>
+                    <p>Achieved a passing score on both Microsoft Word and Excel certifications</p>
+                    <p>Microsoft Word [dCP5-XVHT] and Microsoft [wAmJ2-22X8]</p>
+                </div>
+
+                <div class="card-item">
+                    <h1>Network Pro Certification</h1>
+                    <h2 class="sub-text">CompTIA - 2023</h2>
+                    <p>
+                        Achieved a network pro certification for networking including;
+                        planning, installation, configuration, security, and troubleshooting
+                        network issues.
+                    </p>
+                    <a href="https://verification.testout.com/verifycert/6-1C6-V5LTH3">
+                        CompTIA Verification
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div id="experience" class="card-grid">
+            <h1>Experience</h1>
+
+            <hr>
+
+            <div class="card-container">
+                <div class="card-item">
+                    <h1>FIRST Robotics</h1>
+                    <h2 class="sub-text">Team Captain • 2019-2022</h2>
+                    <p>
+                        Participated as a team captain in
+                        <a href="https://www.rocketrobotics.org/">Rocket Robotics</a>
+                        for programming in the Java programming language.
+                        I also worked with the other internal teams to coordinate and
+                        program including helping with building robots.
+                    </p>
+                </div>
+
+                <div class="card-item">
+                    <h1>Programming</h1>
+                    <h2 class="sub-text">Backend / Frontend • 10+ years</h2>
+                    <p>
+                        Most experience in Python and C. Worked with
+                        C++, C#, Java, GoLang, Rust, Haxe, and more.
+                        Starting in HTML, CSS and JavaScript to create
+                        webpages and web interfaces.
+                    </p>
+                </div>
+            </div>
+        </div>
     </body>
 </html>
-
-
-
-
-

@@ -1,0 +1,11 @@
+:root {
+    --background-color: black;
+    --text-color: white;
+    --text-color-accent: gray;
+    --text-color-alt: #404040;
+
+    --text-font: Verdana, Geneva, Tahoma;
+
+    --link-hover-color: gray;
+}
+

@@ -1,0 +1,41 @@
+.sub-text {
+    padding: 0;
+    margin: 0;
+
+    font-size: small;
+    color: lightgray;
+}
+
+.section-title {
+    font-size: large;
+
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.img-link {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    gap: 5px;
+}
+
+.img-link img {
+    width: 1em;
+    height: 1em;
+}
+
+.img-link p {
+    margin: 0;
+    padding: 0;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.card-item h1 {
+    font-size: large;
+}
