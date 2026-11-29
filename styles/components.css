@@ -39,3 +39,18 @@
 .card-item h1 {
     font-size: large;
 }
+
+.button-text:hover {
+    color: var(--text-color-accent);
+    cursor: pointer;
+}
+
+.success-text {
+    width: 100%;
+    color: var(--text-color-success);
+}
+
+.error-text {
+    width: 100%;
+    color: var(--text-color-error);
+}

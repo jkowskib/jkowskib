@@ -1,10 +1,11 @@
 :root {
     --background-color: black;
+    --text-font: Verdana, Geneva, Tahoma;
     --text-color: white;
     --text-color-accent: gray;
     --text-color-alt: #404040;
-
-    --text-font: Verdana, Geneva, Tahoma;
+    --text-color-success: lightgreen;
+    --text-color-error: lightcoral;
 
     --link-hover-color: gray;
 }
